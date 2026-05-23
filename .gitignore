@@ -1,0 +1,32 @@
+# Chú ý: File này cần được đặt ở thư mục GỐC của dự án (ngang hàng với thư mục src/ và thư mục github/)
+
+# Môi trường ảo (Virtual Environments)
+venv/
+.venv/
+env/
+.env/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Trọng số mô hình (Model Weights - file .h5 siêu nặng)
+checkpoints/
+
+# Bộ nhớ đệm của Python (Python Cache)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Cấu hình IDE (IDE settings)
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MacOS files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Nếu không muốn upload raw data (tùy chọn)
+# data/raw/

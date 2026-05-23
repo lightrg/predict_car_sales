@@ -1,0 +1,18 @@
+DANH SÁCH CÁC THƯ MỤC VÀ FILE SẼ ĐƯỢC ĐẨY LÊN GITHUB
+
+Thư mục chính (Chứa code và tài liệu):
+- src/                     # Toàn bộ mã nguồn chạy model
+- notebooks/               # Các file Jupyter Notebook nghiên cứu
+- data/                    # Chỉ đẩy cấu trúc và README, (GitHub giới hạn file lớn nên thường không đẩy file .csv quá to, nhưng với dataset nhỏ thì có thể đẩy)
+- results/                 # Chỉ đẩy file README, metrics (.txt, .json) và đồ thị plots/. (Các file kết quả data/.csv không cần đẩy)
+- archive/                 # Code cũ lưu trữ tham khảo
+
+Các file tài liệu (Documentation):
+- README.md
+- ARCHITECTURE.md
+- STRUCTURE.md
+- RULE.md
+- HISTORY.md
+
+LƯU Ý: 
+Mặc định Git sẽ lấy toàn bộ các file trong thư mục dự án để đẩy lên. Những thứ KHÔNG được liệt kê trong danh sách cấm (của file .gitignore) thì sẽ tự động được Github hiểu là "files_to_upload".

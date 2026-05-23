@@ -1,0 +1,8 @@
+Validation Metrics (Source: src/lstm_baseline)
+==================================================
+N samples : 12
+MSE       : 8.2128
+RMSE      : 2.8658
+MAE       : 2.0423
+R²        : 0.4570
+MAPE      : 1.0587%

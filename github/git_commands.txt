@@ -1,0 +1,28 @@
+# CÁC LỆNH ĐỂ ĐẨY CODE LÊN GITHUB
+
+# BƯỚC 0: RẤT QUAN TRỌNG - CHUYỂN FILE .gitignore RA NGOÀI
+# Trước tiên, hãy copy file .gitignore từ thư mục github/ ra ngoài thư mục gốc của dự án.
+# (Nếu không làm bước này, Git sẽ đẩy luôn cả thư mục checkpoints và venv lên mạng làm đầy bộ nhớ)
+cp github/.gitignore .gitignore
+
+# BƯỚC 1: KHỞI TẠO GIT (Nếu dự án chưa từng có git)
+git init
+
+# BƯỚC 2: KIỂM TRA TRẠNG THÁI (Xem những file nào chuẩn bị được thêm)
+git status
+
+# BƯỚC 3: THÊM TẤT CẢ FILE VÀO HÀNG ĐỢI
+git add .
+
+# BƯỚC 4: LƯU TRỮ (COMMIT)
+git commit -m "feat: setup project structure, update docs and model architectures"
+
+# BƯỚC 5: ĐỔI TÊN NHÁNH CHÍNH (Tiêu chuẩn hiện nay dùng 'main' thay cho 'master')
+git branch -M main
+
+# BƯỚC 6: LIÊN KẾT VỚI REPO TRÊN GITHUB CỦA BẠN
+# (Thay thế đường link bên dưới bằng link Github repo của bạn)
+git remote add origin https://github.com/Tên-Của-Bạn/Tên-Repo-Của-Bạn.git
+
+# BƯỚC 7: ĐẨY CODE LÊN GITHUB
+git push -u origin main

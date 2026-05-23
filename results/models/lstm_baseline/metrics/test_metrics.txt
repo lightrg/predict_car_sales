@@ -1,0 +1,8 @@
+Test Metrics (Source: src/lstm_baseline)
+==================================================
+N samples : 17
+MSE       : 8.6453
+RMSE      : 2.9403
+MAE       : 1.9355
+R²        : 0.4477
+MAPE      : 1.0587%

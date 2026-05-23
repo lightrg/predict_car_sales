@@ -1,0 +1,8 @@
+Validation Metrics (Split: Validation, Source: Notebook)
+==================================================
+N samples : 12
+MSE       : 23.1329
+RMSE      : 4.8097
+MAE       : 4.0860
+R²        : -0.5294
+MAPE      : 2.1374%
